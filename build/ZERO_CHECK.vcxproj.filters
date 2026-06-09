@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\Git\matrix_rain_shader\build\CMakeFiles\2327e5cbf1c053b68682978faaa6d12f\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DEC22A57-A55A-36BD-9921-9D8A7CEE8589}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

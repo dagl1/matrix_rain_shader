@@ -1,0 +1,10 @@
+^E:\GIT\MATRIX_RAIN_SHADER\BUILD\CMAKEFILES\2327E5CBF1C053B68682978FAAA6D12F\GENERATE.STAMP.RULE
+setlocal
+"E:\Progam Files\Cmake\bin\cmake.exe" -SE:/Git/matrix_rain_shader -BE:/Git/matrix_rain_shader/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/Git/matrix_rain_shader/build/matrix_rain_shader.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
